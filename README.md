@@ -1,119 +1,85 @@
 <!-- =========================================================
-     SAMARTH SWAMI — GITHUB PROFILE README
-     Repository: Sam27112004/Sam27112004
+     SAMARTH SWAMI
+     GitHub Profile: Sam27112004
      ========================================================= -->
 
-<!-- HERO -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:312e81,100:0f766e&text=SAMARTH%20SWAMI&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Software%20Systems&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,55:1e1b4b,100:312e81&text=SAMARTH%20SWAMI&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=61&descSize=17&animation=fadeIn"
+    width="100%"
+  />
 </p>
 
 <p align="center">
   <a href="https://github.com/Sam27112004">
-    <img src="https://img.shields.io/badge/GitHub-Sam27112004-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/Sam27112004?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-View%20Repositories-2563eb?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Repositories-View-334155?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
 <br>
 
-<h2 align="center">I build systems, not just demos.</h2>
-
 <p align="center">
-  Computer Science student focused on <b>Artificial Intelligence, Agentic Systems,
-  RAG, automation, and practical software engineering.</b>
+  <b>Computer Science student interested in AI, intelligent software systems, and backend engineering.</b>
 </p>
 
 <p align="center">
-  I enjoy taking a real-world problem, breaking it into systems and components,
-  and turning the idea into something that can actually be built and tested.
+  I like working on problems where software, data, and AI come together.
 </p>
-
-<br>
 
 ---
 
-## 🚀 What I'm Building
+## Current Work
 
-<table>
-<tr>
-<td width="50%">
+### Agentic CRM
 
-### 🤖 Agentic CRM
+An AI-assisted customer support platform built around incoming customer emails.
 
-An AI-powered customer-support CRM designed around intelligent email processing.
+The project explores:
 
-The system combines:
-
-* LLM-based classification
-* RAG
-* autonomous agents
-* tool calling
-* sentiment analysis
-* workflow automation
-* human escalation
+* intent classification
+* retrieval-augmented generation
+* tool-using agents
+* knowledge retrieval
+* response generation
+* escalation and workflow automation
 
 <a href="https://github.com/Sam27112004/Agentic-CRM">
-  <img src="https://img.shields.io/badge/Explore%20Project-Agentic%20CRM-6366f1?style=flat-square&logo=github" />
+  <img src="https://img.shields.io/badge/View%20Repository-6366f1?style=flat-square&logo=github&logoColor=white" />
 </a>
 
-</td>
+### CDSCO Medical Device Application Builder
 
-<td width="50%">
+An ongoing project exploring an AI-assisted workflow for CDSCO medical-device applications.
 
-### 🏥 CDSCO Medical Device Application Builder
+The system is being designed around:
 
-Currently exploring an AI-assisted system for helping users navigate complex CDSCO medical-device application workflows.
-
-The focus is on:
-
-* dynamic forms
+* dynamic application workflows
 * document processing
 * information extraction
-* RAG
-* requirement guidance
+* regulatory requirement retrieval
+* assisted form completion
 * user review and validation
 
-</td>
-</tr>
-</table>
-
 ---
 
-## 🧠 Areas I'm Interested In
-
-```text
-Artificial Intelligence
-        ↓
-LLMs ── RAG ── Agents ── Tool Calling
-        ↓
-Intelligent Automation
-        ↓
-Real-world Software Systems
-```
-
-I'm particularly interested in the space between **AI research concepts and usable software** — building systems where models interact with data, tools, APIs, databases and users rather than existing as isolated chatbots.
-
----
-
-## 🛠️ Tech Stack
+## Technologies
 
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,sql,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript,sql" />
 </p>
 
-### AI / Data
+### AI / ML
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=pytorch" />
 </p>
 
-`LLMs` · `RAG` · `Embeddings` · `Vector Search` · `Agents` · `NLP`
+`LLMs` · `RAG` · `Embeddings` · `Vector Search` · `NLP` · `AI Agents`
 
 ### Backend & Databases
 
@@ -121,65 +87,73 @@ I'm particularly interested in the space between **AI research concepts and usab
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb" />
 </p>
 
-### Frontend & Tools
+### Web & Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,git,github,docker,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,git,github,docker,linux" />
 </p>
 
 ---
 
-## ⭐ Featured Projects
+## Selected Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Agentic CRM
+### Agentic CRM
 
-AI-powered CRM that processes incoming customer emails, retrieves relevant knowledge, reasons over context, uses tools and decides whether to respond, escalate or flag an issue.
+AI-assisted customer support CRM focused on processing and responding to incoming customer emails.
 
-**Python · FastAPI · React · PostgreSQL · ChromaDB · LLMs · RAG**
+**Python · RAG · LLMs · Agents · FastAPI · React**
 
-<a href="https://github.com/Sam27112004/Agentic-CRM">View repository →</a>
+<br>
+
+<a href="https://github.com/Sam27112004/Agentic-CRM">Repository →</a>
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Assembly IDE
+### Assembly IDE
 
-A web-based interactive Assembly IDE implementing a two-pass assembler.
+Interactive web-based Assembly IDE with a two-pass assembler implementation.
 
-**JavaScript · Assembly · Web Development · Compiler Concepts**
+**JavaScript · Assembly · Compiler Concepts**
 
-<a href="https://github.com/Sam27112004/assembly-ide">View repository →</a>
+<br>
+
+<a href="https://github.com/Sam27112004/assembly-ide">Repository →</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏥 Healthcare Appointment
+### Healthcare Appointment
 
-Healthcare appointment platform combining scheduling with AI-generated symptom summaries, prescriptions, notifications and calendar integration.
+Healthcare appointment platform combining scheduling functionality with AI-assisted features and external service integrations.
 
-**TypeScript · AI · Web Development · APIs**
+**TypeScript · React · APIs · AI**
 
-<a href="https://github.com/Sam27112004/Healthcare_Appointment">View repository →</a>
+<br>
+
+<a href="https://github.com/Sam27112004/Healthcare_Appointment">Repository →</a>
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌊 AquaScope
+### AquaScope
 
-A Python-based project exploring intelligent analysis around water/environmental data.
+A project exploring software and data-driven approaches to water and environmental applications.
 
-**Python · Data / AI**
+**Python · Data · AI**
 
-<a href="https://github.com/Sam27112004/AquaScope">View repository →</a>
+<br>
+
+<a href="https://github.com/Sam27112004/AquaScope">Repository →</a>
 
 </td>
 </tr>
@@ -187,104 +161,36 @@ A Python-based project exploring intelligent analysis around water/environmental
 
 ---
 
-## 📊 GitHub
+## Currently Learning
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Sam27112004&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sam27112004&layout=compact&hide_border=true&theme=transparent"
-    height="165"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Sam27112004&hide_border=true&theme=transparent"
-    width="60%"
-  />
-</p>
-
----
-
-## 🌱 Currently Learning
-
-* Advanced LLM application architecture
-* Agentic workflows and tool-use
-* RAG systems and retrieval evaluation
+* LLM application architecture
+* Agentic workflows and tool use
+* RAG and retrieval evaluation
 * Backend architecture
 * System design
 * DevOps and CI/CD
-* Testing and production-oriented software engineering
-* Data Structures & Algorithms
+* Software testing
+* Data Structures and Algorithms
 
 ---
 
-## 🧩 How I Like to Build
-
-```text
-Problem
-  │
-  ├── Understand the requirements
-  │
-  ├── Break the problem into components
-  │
-  ├── Design the architecture
-  │
-  ├── Build → Test → Debug
-  │
-  ├── Evaluate the system
-  │
-  └── Iterate
-```
-
-I'm less interested in building something just because a technology is popular, and more interested in understanding **why a particular architecture, model, database, retrieval strategy or algorithm makes sense for the problem.**
-
----
-
-## 📈 What You'll Find Here
-
-```text
-AI / ML
-├── LLM applications
-├── RAG systems
-├── Intelligent agents
-└── AI-assisted automation
-
-Software Engineering
-├── Backend systems
-├── APIs
-├── Databases
-├── Web applications
-└── System architecture
-
-Computer Science
-├── DSA
-├── DBMS
-├── Operating Systems
-├── Computer Networks
-└── Compiler / Systems concepts
-```
-
----
-
-## 🤝 Let's Connect
+## GitHub
 
 <p align="center">
-  <a href="https://github.com/Sam27112004">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/Sam27112004?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-0f172a?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Add your LinkedIn once you have the profile URL -->
-</p>
-
-<p align="center">
-  <i>Always learning. Always building.</i>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f172a,50:312e81,100:0f766e" width="100%" />
+  <i>Selected work and experiments live here.</i>
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f172a,55:1e1b4b,100:312e81"
+    width="100%"
+  />
 </p>
